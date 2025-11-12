@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacker OS Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main OS Interface -->
+    <div id="os-screen" class="screen">
+        <!-- Desktop -->
+        <div class="desktop">
+            <div class="icons">
+                <div class="icon" onclick="openApp('terminal')">
+                    <div class="icon-img">🖥️</div>
+                    <span>Terminal</span>
+                </div>
+                <div class="icon" onclick="openApp('browser')">
+                    <div class="icon-img">🌐</div>
+                    <span>Browser</span>
+                </div>
+                <div class="icon" onclick="openApp('filemanager')">
+                    <div class="icon-img">📁</div>
+                    <span>Files</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Taskbar -->
+        <div class="taskbar">
+            <div class="start-menu" onclick="toggleStartMenu()">
+                🚀 START
+            </div>
+            <div class="open-apps" id="open-apps"></div>
+            <div class="system-tray">
+                <span id="time"></span>
+            </div>
+        </div>
+
+        <!-- Start Menu -->
+        <div id="start-menu" class="start-menu-panel hidden">
+            <div class="menu-item" onclick="openApp('terminal')">
+                <span>🖥️ Terminal</span>
+            </div>
+            <div class="menu-item" onclick="openApp('browser')">
+                <span>🌐 Web Browser</span>
+            </div>
+            <div class="menu-item" onclick="openApp('filemanager')">
+                <span>📁 File Manager</span>
+            </div>
+            <div class="menu-item" onclick="openApp('settings')">
+                <span>⚙️ Settings</span>
+            </div>
+        </div>
+
+        <!-- App Windows -->
+        <div id="app-windows"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
